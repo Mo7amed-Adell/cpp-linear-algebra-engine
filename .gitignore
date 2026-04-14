@@ -1,0 +1,12 @@
+# build files
+build/
+*.exe
+*.out
+
+# IDE files
+.vs/
+.vscode/
+CMakeFiles/
+
+# OS files
+.DS_Store
